@@ -1,0 +1,54 @@
+# Cloud & VPS 36-Month TCO Benchmarks & Open Dataset
+
+Open structured dataset, engineering A4 PDF audit reports, and lightweight CLI estimator for comparing managed cloud hosting, self-hosted Linux VPS, and SaaS automation stacks over a **36-month Total Cost of Ownership (TCO)** horizon.
+
+- **Interactive Web Calculator:** [https://cloud.hitpresence.com/](https://cloud.hitpresence.com/)
+- **Structured JSON Dataset:** [`data.json`](./data.json)
+- **LLM & AI Agent Index:** [https://cloud.hitpresence.com/llms.txt](https://cloud.hitpresence.com/llms.txt)
+- **RSS Feed:** [https://cloud.hitpresence.com/feed.xml](https://cloud.hitpresence.com/feed.xml)
+
+*Last automated dataset sync: 2026-11-29 13:20 UTC*
+
+---
+
+## Provider Pricing & Renewal Snapshot
+
+| Provider | Positioning | Entry Rate | Renewal Behavior | Trial / Guarantee |
+| :--- | :--- | :--- | :--- | :--- |
+| [**Cloudways**](https://hitpresence.com/cloudways) | Best Overall Managed Cloud | ~$14/mo | Same rate (no renewal hike) | 3-day free trial (no credit card) |
+| [**FastComet**](https://hitpresence.com/fastcomet) | Best Managed NVMe VPS & Speed | ~$2.19/mo (Shared) · ~$46/mo (Cloud VPS) | Standard renewal rates | 45-day money-back guarantee |
+| [**SiteGround**](https://hitpresence.com/is8q) | Best for WordPress & Support | ~$2.99/mo (promo) | Higher renewal after initial term | 30-day money-back guarantee |
+| [**Infomaniak**](https://hitpresence.com/u7fm) | Best Sovereign EU Cloud & GDPR | ~€5.75/mo (VPS Lite) · ~€29/mo (Managed Cloud) | Transparent fixed pricing | 30-day money-back guarantee |
+| [**Hostinger Cloud**](https://hitpresence.com/51c9) | Best Budget Multi-Site Cloud | ~$7.99/mo (promo) | Higher renewal on multi-year plans | 30-day money-back guarantee |
+| [**Hostinger Managed WooCommerce**](https://hitpresence.com/6blj) | Best Budget E-Commerce Start | ~$3.99/mo (promo) | Higher renewal after initial term | 30-day money-back guarantee |
+| [**PlanetHoster**](https://hitpresence.com/qsx9) | Best Hybrid Multi-Site Platform | ~$6/mo (The World) | Stable renewal rates | 14-day money-back guarantee |
+| [**Systeme.io**](https://hitpresence.com/systemeio) | Zero-Server All-in-One Alternative | $0/mo (Free plan up to 2,000 contacts) | Free forever tier available | Free plan — no card required |
+| [**NordVPN**](https://ciblecash.com/nord-vpn) | Essential SSH & Admin Security | ~$3.39/mo (2-year plan) | Standard renewal rates | 30-day money-back guarantee |
+
+---
+
+## Latest Engineering Audits & 36-Month TCO PDF Reports
+
+Every benchmark includes both an interactive web breakdown and a downloadable offline A4 engineering PDF report:
+
+| Benchmark Topic | Interactive Guide | Downloadable A4 PDF Report |
+| :--- | :--- | :--- |
+| Best Sovereign European VPS for Docker & n8n Automation (GDPR Guide) | [Read Web Audit](https://cloud.hitpresence.com/guides/best-sovereign-eu-vps-docker-n8n-gdpr.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/best-sovereign-eu-vps-docker-n8n-gdpr.pdf) |
+| Cloudways vs FastComet Managed Cloud VPS: Which Fits Your Stack? | [Read Web Audit](https://cloud.hitpresence.com/guides/cloudways-vs-fastcomet-managed-vps-comparison.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/cloudways-vs-fastcomet-managed-vps-comparison.pdf) |
+| Cloudways vs SiteGround for WooCommerce: Real Speed & 3-Year Renewal Cost | [Read Web Audit](https://cloud.hitpresence.com/guides/cloudways-vs-siteground-woocommerce-speed-renewal-cost.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/cloudways-vs-siteground-woocommerce-speed-renewal-cost.pdf) |
+| FastComet vs Hostinger Cloud: Latency, Backups & Multi-Site Scaling | [Read Web Audit](https://cloud.hitpresence.com/guides/fastcomet-vs-hostinger-cloud-multi-site-benchmark.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/fastcomet-vs-hostinger-cloud-multi-site-benchmark.pdf) |
+| How Much RAM and vCPU Does WooCommerce Need? Real Sizing Benchmarks | [Read Web Audit](https://cloud.hitpresence.com/guides/how-much-ram-vcpu-for-woocommerce-2026.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/how-much-ram-vcpu-for-woocommerce-2026.pdf) |
+| Infomaniak VPS vs PlanetHoster HybridCloud: European Hosting Breakdown | [Read Web Audit](https://cloud.hitpresence.com/guides/infomaniak-vps-vs-planethoster-hybridcloud-europe.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/infomaniak-vps-vs-planethoster-hybridcloud-europe.pdf) |
+| WordPress VPS + Email Marketing Stack vs Systeme.io: Real Monthly Cost | [Read Web Audit](https://cloud.hitpresence.com/guides/wordpress-vps-plus-smtp-vs-systemeio-total-cost.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/wordpress-vps-plus-smtp-vs-systemeio-total-cost.pdf) |
+
+---
+
+## Quick CLI Usage (`tco_cli.py`)
+
+Estimate the true 36-month cost of a hosting plan (factoring in post-promo renewal jumps and monthly sysadmin maintenance hours) using Python 3 standard library only:
+
+```bash
+python3 tco_cli.py --entry 4.99 --renewal 16.99 --promo-months 12 --ops-hours 1.5
+```
+
+For multi-provider side-by-side simulations, workload sizing (RAM, NVMe, PHP-FPM workers, Docker/n8n stacks), and full PDF exports, use the live tool at **[cloud.hitpresence.com](https://cloud.hitpresence.com/)**.
