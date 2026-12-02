@@ -7,7 +7,7 @@ Open structured dataset, engineering A4 PDF audit reports, and lightweight CLI e
 - **LLM & AI Agent Index:** [https://cloud.hitpresence.com/llms.txt](https://cloud.hitpresence.com/llms.txt)
 - **RSS Feed:** [https://cloud.hitpresence.com/feed.xml](https://cloud.hitpresence.com/feed.xml)
 
-*Last automated dataset sync: 2026-11-29 13:20 UTC*
+*Last automated dataset sync: 2026-12-02 15:15 UTC*
 
 ---
 
@@ -33,12 +33,18 @@ Every benchmark includes both an interactive web breakdown and a downloadable of
 
 | Benchmark Topic | Interactive Guide | Downloadable A4 PDF Report |
 | :--- | :--- | :--- |
+| Best Cloud Hosting for Multi-Site SEO Portfolios (20 to 50 Sites) | [Read Web Audit](https://cloud.hitpresence.com/guides/best-cloud-hosting-niche-seo-portfolios.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/best-cloud-hosting-niche-seo-portfolios.pdf) |
 | Best Sovereign European VPS for Docker & n8n Automation (GDPR Guide) | [Read Web Audit](https://cloud.hitpresence.com/guides/best-sovereign-eu-vps-docker-n8n-gdpr.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/best-sovereign-eu-vps-docker-n8n-gdpr.pdf) |
 | Cloudways vs FastComet Managed Cloud VPS: Which Fits Your Stack? | [Read Web Audit](https://cloud.hitpresence.com/guides/cloudways-vs-fastcomet-managed-vps-comparison.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/cloudways-vs-fastcomet-managed-vps-comparison.pdf) |
 | Cloudways vs SiteGround for WooCommerce: Real Speed & 3-Year Renewal Cost | [Read Web Audit](https://cloud.hitpresence.com/guides/cloudways-vs-siteground-woocommerce-speed-renewal-cost.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/cloudways-vs-siteground-woocommerce-speed-renewal-cost.pdf) |
 | FastComet vs Hostinger Cloud: Latency, Backups & Multi-Site Scaling | [Read Web Audit](https://cloud.hitpresence.com/guides/fastcomet-vs-hostinger-cloud-multi-site-benchmark.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/fastcomet-vs-hostinger-cloud-multi-site-benchmark.pdf) |
+| Hostinger Cloud vs NordVPN Cloud for Agency Staging VPS: Speed & Cost Showdown | [Read Web Audit](https://cloud.hitpresence.com/guides/hostinger-vs-nordvpn-cloud-for-agency-staging-environments.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/hostinger-vs-nordvpn-cloud-for-agency-staging-environments.pdf) |
+| Hostinger WooCommerce vs Cloudways for High-Ticket Subscriptions: 3-Year EU GDPR Cost Showdown | [Read Web Audit](https://cloud.hitpresence.com/guides/hostinger-woocommerce-vs-cloudways-for-high-traffic-subscriptions-gdpr-costs.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/hostinger-woocommerce-vs-cloudways-for-high-traffic-subscriptions-gdpr-costs.pdf) |
 | How Much RAM and vCPU Does WooCommerce Need? Real Sizing Benchmarks | [Read Web Audit](https://cloud.hitpresence.com/guides/how-much-ram-vcpu-for-woocommerce-2026.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/how-much-ram-vcpu-for-woocommerce-2026.pdf) |
 | Infomaniak VPS vs PlanetHoster HybridCloud: European Hosting Breakdown | [Read Web Audit](https://cloud.hitpresence.com/guides/infomaniak-vps-vs-planethoster-hybridcloud-europe.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/infomaniak-vps-vs-planethoster-hybridcloud-europe.pdf) |
+| Hardening a Linux Cloud VPS: SSH Keys, Firewall Rules & Static VPN Access | [Read Web Audit](https://cloud.hitpresence.com/guides/secure-linux-vps-ssh-firewall-remote-admin.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/secure-linux-vps-ssh-firewall-remote-admin.pdf) |
+| Self-Hosted WordPress VPS vs All-in-One Funnel Builder: TCO Analysis | [Read Web Audit](https://cloud.hitpresence.com/guides/self-hosted-vps-vs-all-in-one-funnel-platform.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/self-hosted-vps-vs-all-in-one-funnel-platform.pdf) |
+| SiteGround vs FastComet: WordPress Speed, Staging & Renewal Reality | [Read Web Audit](https://cloud.hitpresence.com/guides/siteground-vs-fastcomet-wordpress-migration-support.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/siteground-vs-fastcomet-wordpress-migration-support.pdf) |
 | WordPress VPS + Email Marketing Stack vs Systeme.io: Real Monthly Cost | [Read Web Audit](https://cloud.hitpresence.com/guides/wordpress-vps-plus-smtp-vs-systemeio-total-cost.html) | [Download PDF Report](https://cloud.hitpresence.com/reports/wordpress-vps-plus-smtp-vs-systemeio-total-cost.pdf) |
 
 ---
