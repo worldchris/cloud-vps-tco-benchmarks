@@ -1,6 +1,6 @@
 {
   "site": "https://cloud.hitpresence.com",
-  "generated_at": "2026-12-02T08:15:07.862304+00:00",
+  "generated_at": "2026-12-05T08:15:07.589805+00:00",
   "interactive_calculator": "https://cloud.hitpresence.com/",
   "rss_feed": "https://cloud.hitpresence.com/feed.xml",
   "providers": {
@@ -100,7 +100,7 @@
         "Which Should You Choose? Decision Matrix",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "best-sovereign-eu-vps-docker-n8n-gdpr",
@@ -115,7 +115,22 @@
         "Which Solution Fits Your Use Case?",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "best-vps-for-laravel-queue-workers-eu-gdpr-cost-breakdown-hostinger-vs-cloudways",
+      "title": "Best VPS for Laravel Queues & Workers: Hostinger vs Cloudways EU GDPR Cost",
+      "description": "Compare Hostinger Cloud vs Cloudways for Laravel queues & workers: EU GDPR pricing, CPU/RAM specs, 3-year renewal costs, and real-world performance for high-traffic Laravel apps.",
+      "article_url": "https://cloud.hitpresence.com/guides/best-vps-for-laravel-queue-workers-eu-gdpr-cost-breakdown-hostinger-vs-cloudways.html",
+      "pdf_report_url": "https://cloud.hitpresence.com/reports/best-vps-for-laravel-queue-workers-eu-gdpr-cost-breakdown-hostinger-vs-cloudways.pdf",
+      "sections": [
+        "Laravel Queue & Worker Requirements: CPU, RAM, and Storage",
+        "EU GDPR Pricing: Promo vs Renewal for 3 Years",
+        "Performance Benchmarks: Queue Workers Under Load",
+        "Which VPS Wins for Laravel Queues? Decision Matrix",
+        "Frequently Asked Questions"
+      ],
+      "updated": "2026-12-05"
     },
     {
       "slug": "cloudways-vs-fastcomet-managed-vps-comparison",
@@ -130,7 +145,7 @@
         "Use Cases: Who Wins?",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "cloudways-vs-siteground-woocommerce-speed-renewal-cost",
@@ -145,7 +160,7 @@
         "WooCommerce-Specific Features & Guarantees",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "fastcomet-vs-hostinger-cloud-multi-site-benchmark",
@@ -160,7 +175,37 @@
         "Multi-Site Scaling & Management Tools",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "fastcomet-vs-hostinger-woocommerce-subscription-stack-eu-gdpr-cost",
+      "title": "FastComet vs Hostinger WooCommerce Subscriptions: EU GDPR Cost & Speed for Subscription Apps",
+      "description": "Compare FastComet vs Hostinger WooCommerce hosting for EU GDPR-compliant subscription stores. Analyze vCPU/RAM needs, PCI compliance, renewal pricing, and TTFB impact on checkout flows.",
+      "article_url": "https://cloud.hitpresence.com/guides/fastcomet-vs-hostinger-woocommerce-subscription-stack-eu-gdpr-cost.html",
+      "pdf_report_url": "https://cloud.hitpresence.com/reports/fastcomet-vs-hostinger-woocommerce-subscription-stack-eu-gdpr-cost.pdf",
+      "sections": [
+        "Hosting Architecture: vCPU, RAM, and PCI Compliance Overhead",
+        "EU GDPR Compliance: Data Residency and Backup Policies",
+        "Renewal Pricing: Long-Term Costs for Subscription Stores",
+        "TTFB Impact: Checkout Flow Latency for EU Customers",
+        "Frequently Asked Questions"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "ghost-cms-vps-sizing-cloudways-vs-fastcomet-eu-gdpr-renewal-cost",
+      "title": "Ghost CMS VPS Sizing: Cloudways vs FastComet for EU GDPR Renewal Costs",
+      "description": "Compare Ghost CMS VPS sizing for Cloudways vs FastComet: CPU/RAM needs, EU GDPR renewal costs, and real-world performance for 5K–50K monthly visitors. See which offers better value and compliance.",
+      "article_url": "https://cloud.hitpresence.com/guides/ghost-cms-vps-sizing-cloudways-vs-fastcomet-eu-gdpr-renewal-cost.html",
+      "pdf_report_url": "https://cloud.hitpresence.com/reports/ghost-cms-vps-sizing-cloudways-vs-fastcomet-eu-gdpr-renewal-cost.pdf",
+      "sections": [
+        "Ghost CMS Server Requirements by Traffic Volume",
+        "Cloudways vs FastComet: Pricing and Renewal Policies",
+        "Real-World Performance: 5K–50K Visitors",
+        "EU GDPR Compliance and Data Residency",
+        "Frequently Asked Questions"
+      ],
+      "updated": "2026-12-05"
     },
     {
       "slug": "hostinger-vs-nordvpn-cloud-for-agency-staging-environments",
@@ -175,7 +220,7 @@
         "Security & Remote Access: Firewalls vs. Managed Stacks",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "hostinger-woocommerce-vs-cloudways-for-high-traffic-subscriptions-gdpr-costs",
@@ -190,7 +235,22 @@
         "Which Should You Choose? Decision Matrix",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "hostinger-woocommerce-vs-cloudways-for-subscription-apps-eu-gdpr-cost",
+      "title": "Hostinger WooCommerce vs Cloudways: EU GDPR Cost & Speed for Subscription Apps",
+      "description": "Compare Hostinger WooCommerce vs Cloudways for EU GDPR-compliant WooCommerce subscriptions: 2-year costs, real TTFB, backups, support, and renewal pricing breakdown for n8n + Postgres vs managed stacks.",
+      "article_url": "https://cloud.hitpresence.com/guides/hostinger-woocommerce-vs-cloudways-for-subscription-apps-eu-gdpr-cost.html",
+      "pdf_report_url": "https://cloud.hitpresence.com/reports/hostinger-woocommerce-vs-cloudways-for-subscription-apps-eu-gdpr-cost.pdf",
+      "sections": [
+        "EU GDPR-Compliant Cost Comparison (2-Year Term)",
+        "Real-World TTFB for WooCommerce Subscriptions",
+        "Backup, Support, and Add-On Costs",
+        "Which Should You Choose for WooCommerce Subscriptions?",
+        "Frequently Asked Questions"
+      ],
+      "updated": "2026-12-05"
     },
     {
       "slug": "how-much-ram-vcpu-for-woocommerce-2026",
@@ -205,7 +265,7 @@
         "Redis Object Cache: Cut Database Load by 40–60%",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "infomaniak-vps-vs-planethoster-hybridcloud-europe",
@@ -220,7 +280,37 @@
         "Compliance and Data Sovereignty: GDPR-Centric vs Multi-Region",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "moodle-vps-sizing-cloudways-vs-fastcomet-eu-gdpr-cost-breakdown",
+      "title": "Moodle VPS Sizing: Cloudways vs FastComet EU GDPR Cost Breakdown",
+      "description": "Compare Cloudways vs FastComet VPS sizing for 50–200 Moodle students: CPU/RAM/disk specs, EU GDPR compliance, managed MySQL costs, and 3-year renewal price deltas to avoid overspend.",
+      "article_url": "https://cloud.hitpresence.com/guides/moodle-vps-sizing-cloudways-vs-fastcomet-eu-gdpr-cost-breakdown.html",
+      "pdf_report_url": "https://cloud.hitpresence.com/reports/moodle-vps-sizing-cloudways-vs-fastcomet-eu-gdpr-cost-breakdown.pdf",
+      "sections": [
+        "Moodle VPS Sizing for 50–200 Students: CPU, RAM, and Disk Requirements",
+        "Cloudways vs FastComet: VPS Tier Comparison for Moodle",
+        "EU GDPR Compliance and Data Residency",
+        "3-Year Cost Comparison: Entry vs Renewal Pricing",
+        "Frequently Asked Questions"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "n8n-postgres-vps-sizing-cloudways-vs-hostinger-cloud-gdpr-cost",
+      "title": "n8n & Postgres VPS Sizing: Cloudways vs Hostinger Cloud EU GDPR Cost Breakdown",
+      "description": "Compare n8n workflow + Postgres VPS sizing on Cloudways vs Hostinger Cloud for EU GDPR workloads. RAM, vCPU, storage, latency, and 3-year renewal cost breakdown to pick the right stack.",
+      "article_url": "https://cloud.hitpresence.com/guides/n8n-postgres-vps-sizing-cloudways-vs-hostinger-cloud-gdpr-cost.html",
+      "pdf_report_url": "https://cloud.hitpresence.com/reports/n8n-postgres-vps-sizing-cloudways-vs-hostinger-cloud-gdpr-cost.pdf",
+      "sections": [
+        "Workload Requirements: n8n + Postgres Sizing Guide",
+        "Cloudways DigitalOcean 2GB vs Hostinger Cloud 2GB: Specs & Cost",
+        "Performance & Scalability: Real-World Workloads",
+        "EU GDPR Compliance & Data Residency",
+        "Frequently Asked Questions"
+      ],
+      "updated": "2026-12-05"
     },
     {
       "slug": "secure-linux-vps-ssh-firewall-remote-admin",
@@ -235,7 +325,7 @@
         "4. Static VPN Whitelisting: NordVPN vs Infomaniak",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "self-hosted-vps-vs-all-in-one-funnel-platform",
@@ -250,7 +340,7 @@
         "Performance & Scalability Under Load",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "siteground-vs-fastcomet-wordpress-migration-support",
@@ -265,7 +355,7 @@
         "Support & Guarantees: When to Choose Which",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     },
     {
       "slug": "wordpress-vps-plus-smtp-vs-systemeio-total-cost",
@@ -280,7 +370,7 @@
         "When to Choose Which",
         "Frequently Asked Questions"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-05"
     }
   ]
 }
